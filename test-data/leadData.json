@@ -1,0 +1,28 @@
+{
+  "lead": {
+    "salutation": "Mr.",
+    "firstName": "Sandeep",
+    "lastName": "Kumar",
+    "company": "Ridely Technologies",
+    "title": "QA Automation Engineer",
+    "leadSource": "Employee",
+    "industry": "Technology",
+    "annualRevenue": "100000",
+    "employees": "200",
+    "secondaryEmail": "qa@test.com",
+    "phone": "9876543210",
+    "mobile": "9999999999",
+    "fax": "011123456",
+    "email": "sandeep@test.com",
+    "website": "https://ridely.com",
+    "leadStatus": "Attempted to Contact",
+    "rating": "Active",
+    "street": "Sector 62",
+    "poBox": "110001",
+    "postalCode": "201301",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "description": "Lead created by Playwright."
+  }
+}

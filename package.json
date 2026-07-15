@@ -1,0 +1,55 @@
+{
+  "name": "vtigercrm",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript Automation Framework for Vtiger CRM",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "smoke": "playwright test --grep @smoke",
+    "regression": "playwright test --grep @regression",
+    "sanity": "playwright test --grep @sanity",
+    "headed": "playwright test --headed",
+    "ui": "playwright test --ui",
+    "debug": "playwright test --debug",
+
+    "report": "playwright show-report reports/html-report",
+
+    "allure:generate": "allure generate allure-results --clean -o reports/allure-report",
+    "allure:open": "allure open reports/allure-report",
+    "allure": "npm run allure:generate && npm run allure:open",
+
+    "compile": "tsc --noEmit",
+    "clean": "rimraf reports allure-results",
+    "build": "npm run clean && npm run compile && npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandeepex/vTigercrm_Playwright.git"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "qa",
+    "vtiger",
+    "crm"
+  ],
+  "author": "Sandeep Kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sandeepex/vTigercrm_Playwright/issues"
+  },
+  "homepage": "https://github.com/sandeepex/vTigercrm_Playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0",
+    "allure-commandline": "^2.43.0",
+    "allure-playwright": "^3.10.2",
+    "rimraf": "^6.0.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
